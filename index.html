@@ -285,6 +285,84 @@
         padding: 24px 10px 10px;
     }
 }
+    
+/* EXPANDABLE BOOK CONTENTS */
+
+#contents .parts-menu {
+  max-width: 850px;
+  margin: 35px auto 0;
+}
+
+#contents .part {
+  background: #fffdf8;
+  border: 1px solid #dfcda9;
+  border-radius: 9px;
+  margin-bottom: 13px;
+  overflow: hidden;
+}
+
+#contents .part summary {
+  padding: 20px 50px 20px 24px;
+  cursor: pointer;
+  list-style: none;
+  color: #642b32;
+  font-family: "Times New Roman", serif;
+  font-size: 19px;
+  font-weight: bold;
+  position: relative;
+}
+
+#contents .part summary::-webkit-details-marker {
+  display: none;
+}
+
+#contents .part summary::after {
+  content: "+";
+  position: absolute;
+  right: 23px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b18a48;
+  font-size: 25px;
+  font-weight: normal;
+}
+
+#contents .part[open] summary::after {
+  content: "−";
+}
+
+#contents .part summary span {
+  color: #b18a48;
+  margin-right: 10px;
+}
+
+#contents .part[open] summary {
+  border-bottom: 1px solid #eadfc9;
+}
+
+#contents .chapter-list {
+  padding: 15px 25px 20px 45px;
+  color: #51453e;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+#contents .chapter-list li {
+  padding: 5px 0;
+}
+
+@media (max-width: 600px) {
+  #contents .part summary {
+    font-size: 16px;
+    padding: 17px 42px 17px 16px;
+  }
+
+  #contents .chapter-list {
+    padding: 12px 15px 15px 35px;
+    font-size: 14px;
+  }
+}
+
 
   </style>
 </head>
