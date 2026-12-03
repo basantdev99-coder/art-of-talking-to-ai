@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Art of Talking to AI | Dev Kumar Basant</title>
+
+<meta name="description" content="The Art of Talking to AI by Dev Kumar Basant. A practical guide to asking better questions, writing better prompts and using AI responsibly.">
+
+<meta name="theme-color" content="#101827">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7f3;
+    color: #172033;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #101827;
+    color: white;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e5c58b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101827, #253b55);
+    color: white;
+    min-height: 570px;
+    padding: 75px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #e5c58b;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero h2 {
+    color: #e5c58b;
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #d8dce4;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+.book-cover {
+    width: 310px;
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 20px 50px #0008;
+    transition: transform 0.3s;
+}
+
+.book-cover:hover {
+    transform: translateY(-8px);
+}
+
+.btn {
+    display: inline-block;
+    background: #e5c58b;
+    color: #101827;
+    padding: 14px 27px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 5px 5px 5px 0;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid #e5c58b;
+    color: #e5c58b;
+    background: transparent;
+}
+
+section {
+    padding: 75px 9%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 34px;
+    margin-bottom: 15px;
+    color: #172033;
+}
+
+.subtitle {
+    color: #657080;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.feature {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #0000000a;
+}
+
+.feature h3 {
+    margin: 12px 0;
+    color: #243c5a;
+}
+
+.feature p {
+    color: #657080;
+    font-size: 15px;
+}
+
+.icon {
+    font-size: 30px;
+}
+
+.quote {
+    background: #e9e4d9;
+    padding: 65px 12%;
+}
+
+.quote h2 {
+    font-size: 29px;
+    font-weight: normal;
+    color: #243c5a;
+}
+
+.quote p {
+    margin-top: 15px;
+    color: #657080;
+}
+
+.buy-section {
+    background: #101827;
+    color: white;
+}
+
+.buy-section h2 {
+    color: white;
+}
+
+.buy-section p {
+    color: #d8dce4;
+}
+
+.store-buttons {
+    margin-top: 30px;
+}
+
+.author {
+    max-width: 750px;
+    margin: auto;
+    color: #657080;
+}
+
+footer {
+    background: #0b1220;
+    color: #aeb7c5;
+    text-align: center;
+    padding: 28px;
+    font-size: 13px;
+}
+
+footer a {
+    color: #e5c58b;
+    text-decoration: none;
+}
+
+@media(max-width: 750px) {
+    nav {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-left: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 6%;
+    }
+
+    .book-cover {
+        width: 230px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">THE ART OF TALKING TO AI</div>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#discover">Discover</a>
+        <a href="#author">Author</a>
+        <a href="#buy">Buy</a>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">A PRACTICAL GUIDE TO AI LITERACY</div>
+
+        <h1>THE ART OF TALKING TO AI</h1>
+
+        <h2>A better question can change everything.</h2>
+
+        <p>
+        AI is not just a search engine. It is a powerful companion
+        that can help us learn, create, think and work smarter.
+        Discover how to communicate with AI effectively and
+        use it responsibly.
+        </p>
+
+        <a href="#buy" class="btn">Get Your Copy</a>
+
+        <a href="#discover" class="btn btn-outline">
+        Explore the Book
+        </a>
+
+    </div>
+
+    <div>
+        <img src="book-cover.jpg"
+        alt="The Art of Talking to AI book cover"
+        class="book-cover">
+    </div>
+
+</header>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h2 class="section-title">Why This Book?</h2>
+
+    <p class="subtitle">
+    The ability to communicate with AI is becoming an
+    important skill in education, business and everyday life.
+    This book helps readers develop that skill through
+    practical examples and useful prompts.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <div class="icon">💡</div>
+            <h3>Think Better</h3>
+            <p>
+            Learn how to frame questions, communicate your
+            ideas and get meaningful results from AI.
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="icon">🚀</div>
+            <h3>Work Smarter</h3>
+            <p>
+            Explore how AI can support learning,
+            productivity, creativity and professional work.
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="icon">⚖️</div>
+            <h3>Use AI Responsibly</h3>
+            <p>
+            Understand the importance of human judgement,
+            critical thinking, privacy and responsible AI use.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- QUOTE SECTION -->
+<div class="quote">
+    <h2>
+    "AI is not a substitute for human intelligence,
+    but a powerful companion to enhance it."
+    </h2>
+
+    <p>THE ART OF TALKING TO AI</p>
+</div>
+
+<!-- DISCOVER SECTION -->
+<section id="discover">
+
+    <h2 class="section-title">What Will You Discover?</h2>
+
+    <p class="subtitle">
+    A practical journey from understanding AI to using it
+    effectively in your everyday life.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>01. Understand AI</h3>
+            <p>Discover what AI can and cannot do.</p>
+        </div>
+
+        <div class="feature">
+            <h3>02. Master Prompting</h3>
+            <p>Learn to write clear and effective prompts.</p>
+        </div>
+
+        <div class="feature">
+            <h3>03. Apply AI</h3>
+            <p>Use AI for education, careers and productivity.</p>
+        </div>
+
+        <div class="feature">
+            <h3>04. Think Critically</h3>
+            <p>Verify information and avoid blindly trusting AI.</p>
+        </div>
+
+        <div class="feature">
+            <h3>05. Create with AI</h3>
+            <p>Explore creativity, communication and problem-solving.</p>
+        </div>
+
+        <div class="feature">
+            <h3>06. Responsible AI</h3>
+            <p>Build ethical and responsible AI habits.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- AUTHOR SECTION -->
+<section id="author">
+
+    <h2 class="section-title">About the Author</h2>
+
+    <div class="author">
+
+        <h3>DEV KUMAR BASANT</h3>
+
+        <p>
+        Dev Kumar Basant is passionate about education,
+        technology and the practical application of
+        artificial intelligence.
+
+        Through The Art of Talking to AI, he aims to make
+        AI literacy accessible to students, young
+        professionals and everyday learners.
+
+        His vision is to encourage people to use AI not
+        as a replacement for human thinking, but as a
+        companion for learning, creativity and growth.
+        </p>
+
+    </div>
+</section>
+
+<!-- PURCHASE SECTION -->
+<section id="buy" class="buy-section">
+
+    <h2 class="section-title">
+    Start Your Journey with AI
+    </h2>
+
+    <p>
+    A better question can change everything.
+    Get your copy of The Art of Talking to AI today.
+    </p>
+
+    <div class="store-buttons">
+
+        <a class="btn"
+        href="https://notionpress.com/in/read/the-art-of-talking-to-ai?utm_source=share_publish_email&utm_medium=whatsapp"
+        target="_blank" rel="noopener noreferrer">
+        Buy on Notion Press
+        </a>
+
+        <a class="btn"
+        href="https://amzn.in/d/0dnLsUDu"
+        target="_blank" rel="noopener noreferrer">
+        Buy on Amazon
+        </a>
+
+        <a class="btn"
+        href="https://dl.flipkart.com/s/W5lg5XNNNN"
+        target="_blank" rel="noopener noreferrer">
+        Buy on Flipkart
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>© 2026 The Art of Talking to AI | Dev Kumar Basant</p>
+
+    <p>A better question can change everything.</p>
+
+</footer>
+
+</body>
+</html>
